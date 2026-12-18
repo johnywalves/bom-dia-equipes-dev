@@ -2,9 +2,10 @@ import themeArt from './art'
 import getThemeDay, { themeDay } from './day'
 import themeDream from './dream'
 import themeFriday from './friday'
-import { getRandom, getTheme } from './functions'
+import { getRandom } from './functions'
 import themeFunny from './funny'
 import themeHappy from './happy'
+import { readHistory } from './history'
 import themeHoly from './holy'
 import themeLabor from './labor'
 import themeMonday from './monday'
@@ -44,39 +45,29 @@ libraries.push(...themeDream())
 
 export const completeLibraries = libraries
 
-const getMessage = (): MessageType => {
-  const today = new Date()
-  let theme: FuncTheme
+const weekdayThemes: Record<number, FuncTheme> = {
+  1: themeMonday,
+  3: themeWednesday,
+  5: themeFriday
+}
 
+const getMessage = (
+  history: ReadonlyArray<string> = readHistory(),
+  random: () => number = Math.random,
+  today: Date = new Date()
+): MessageType => {
   const dayTheme: DayTheme | undefined = getThemeDay(today)
-  if (dayTheme && Math.trunc(Math.random() * 2) === 1) {
+  if (dayTheme && !history.includes(dayTheme.id) && random() < 0.5) {
     return dayTheme
   }
 
-  switch (today.getDay()) {
-    case 1:
-      theme = themeMonday
-      break
-    case 3:
-      theme = themeWednesday
-      break
-    case 5:
-      theme = themeFriday
-      break
-    default:
-      theme = getTheme(listThemeGenre)
-  }
+  // Every non-date phrase goes into one flat pool, so all have the same chance
+  const pool: Array<MessageType> = [
+    ...(weekdayThemes[today.getDay()]?.() ?? []),
+    ...listThemeGenre.flatMap((theme) => theme())
+  ]
 
-  const concatenated = theme()
-  concatenated.push(...themeHappy())
-  concatenated.push(...themeHoly())
-  concatenated.push(...themeFunny())
-  concatenated.push(...themeTokusatsu())
-  concatenated.push(...themeArt())
-  concatenated.push(...themeLabor())
-  concatenated.push(...themeDream())
-
-  return getRandom(concatenated)
+  return getRandom(pool, history, random)
 }
 
 export default getMessage

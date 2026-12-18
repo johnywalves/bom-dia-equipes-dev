@@ -48,6 +48,46 @@ const themeArt: FuncTheme = () => [
   {
     id: 'art-l',
     text: 'Cineastas e roteiristas, luz, câmera e ação! Que o dia de hoje seja um grande filme com final feliz e cenas inesquecíveis. 🎥 🍿 🎞️'
+  },
+  {
+    id: 'art-m',
+    text: 'Bom dia, tecelãs e tecelões de histórias, enlacem os fios da imaginação e bordem um dia cheio de cores e texturas. 🧵 🎨 📖'
+  },
+  {
+    id: 'art-n',
+    text: 'Compositoras e compositores da vida, escolham a nota certa, mantenham o compasso e façam do dia uma bela canção. 🎼 🎹 💫'
+  },
+  {
+    id: 'art-o',
+    text: 'Bom dia, grafiteiras e grafiteiros da cidade, pintem os muros com ideias coloridas e deixem esperança em cada parede. 🖌️ 🏙️ 🌈'
+  },
+  {
+    id: 'art-p',
+    text: 'Mímicos e mímicas do bom humor, não precisam de palavras para espalhar alegria, basta um gesto e o dia vira espetáculo. 🎭 👏 😄'
+  },
+  {
+    id: 'art-q',
+    text: 'Bom dia, ceramistas e ceramistos de sonhos, moldem o barro das ideias, levem ao forno do esforço e vejam a obra brilhar. 🏺 🔥 ✨'
+  },
+  {
+    id: 'art-r',
+    text: 'Cartunistas e cartunistos do cotidiano, desenhem o dia com traço de humor e deixem um sorriso em cada quadrinho. ✏️ 📰 😆'
+  },
+  {
+    id: 'art-s',
+    text: 'Bom dia, maestras e maestros da orquestra do trabalho, ergam a batuta e regem o time numa sinfonia de entrega e harmonia. 🎻 🎼 🎷'
+  },
+  {
+    id: 'art-t',
+    text: 'Atrizes e atores de primeira viagem, o palco é grande, a plateia torce por vocês e o primeiro ato é um bom dia caprichado. 🎬 🌟 🎟️'
+  },
+  {
+    id: 'art-u',
+    text: 'Bom dia, artesãs e artesãos do detalhe, cada ponto bem dado e cada cor bem escolhida fazem da obra uma pequena obra-prima. 🧶 🎨 🪡'
+  },
+  {
+    id: 'art-v',
+    text: 'Violonistas e violonistos da alma, dedilhem as cordas do coração e deixem uma melodia suave flutuando pelo escritório. 🎸 🎵 💕'
   }
 ]
 

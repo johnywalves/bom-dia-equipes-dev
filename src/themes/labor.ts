@@ -184,6 +184,46 @@ const themeLabor: FuncTheme = () => [
   {
     id: 'labor-b2',
     text: 'Bombeiras e bombeiros, heróis e heroínas do cotidiano, obrigado por protegerem vidas com coragem, que o dia de hoje seja seguro e tranquilo. 🚒 🧑‍🚒 ❤️'
+  },
+  {
+    id: 'labor-b3',
+    text: 'Bom dia, arquitetas e arquitetos de sonhos, desenhem a planta do dia com traços firmes e deixem espaço para a criatividade morar. 📐 🏗️ 🏠'
+  },
+  {
+    id: 'labor-b4',
+    text: 'Pedreiras e pedreiros do futuro, assentem cada tijolo com capricho, pois a obra de hoje é o alicerce do amanhã. 🧱 👷 🏗️'
+  },
+  {
+    id: 'labor-b5',
+    text: 'Bom dia, médicas e médicos do bom humor, receitem risadas, abraços e muita esperança para curar a rotina. 🩺 💊 😊'
+  },
+  {
+    id: 'labor-b6',
+    text: 'Professoras e professores de plantão, que o giz da paciência nunca acabe e que a lousa do dia esteja repleta de ideias novas. 📚 🧑‍🏫 ✏️'
+  },
+  {
+    id: 'labor-b7',
+    text: 'Bom dia, programadoras e programadores, que o compilador seja gentil, os testes passem de primeira e o deploy seja tranquilo. 💻 ✅ 🚀'
+  },
+  {
+    id: 'labor-b8',
+    text: 'Mecânicas e mecânicos da motivação, afinem o motor do time, troquem o óleo da rotina e acelerem rumo à meta. 🔧 🚗 🏁'
+  },
+  {
+    id: 'labor-b9',
+    text: 'Bom dia, agricultoras e agricultores da esperança, semeiem hoje com carinho e colham amanhã com orgulho. 🌾 🚜 🌽'
+  },
+  {
+    id: 'labor-c1',
+    text: 'Enfermeiras e enfermeiros de coração gigante, cuidar é a mais bela forma de trabalhar, e o dia agradece a dedicação. 💉 🏥 💙'
+  },
+  {
+    id: 'labor-c2',
+    text: 'Bom dia, vendedoras e vendedores do bom papo, convençam com sorriso, atendam com carinho e fechem o dia com chave de ouro. 🛍️ 🤝 🏆'
+  },
+  {
+    id: 'labor-c3',
+    text: 'Faxineiras e faxineiros da organização, deixem tudo brilhando, porque um ambiente limpo é o começo de uma mente leve. 🧹 ✨ 🧼'
   }
 ]
 

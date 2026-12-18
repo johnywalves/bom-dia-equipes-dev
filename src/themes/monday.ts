@@ -56,6 +56,46 @@ const themeMonday: FuncTheme = () => [
   {
     id: 'monday-n',
     text: 'Bom dia, guerreiras e guerreiros da rotina, recarreguem as baterias, que a nova semana vem com energia de sobra e oportunidades à vista. 🔋 💥 🌟'
+  },
+  {
+    id: 'monday-o',
+    text: 'Bom dia e boa semana, segundeiras e segundeiros, a segunda-feira é só um dia comum com uma fama muito exagerada. 📅 😏 ☀️'
+  },
+  {
+    id: 'monday-p',
+    text: 'Segundeiras e segundeiros de plantão, abram os olhos, liguem o ânimo e deixem a semana saber que o time chegou. 👀 🔌 💥'
+  },
+  {
+    id: 'monday-q',
+    text: 'Bom dia, amantes do recomeço, hoje a página está em branco e a caneta da motivação está cheia de tinta. 📄 🖊️ ✨'
+  },
+  {
+    id: 'monday-r',
+    text: 'Guerreiras e guerreiros, a semana começou, o café está forte e a coragem está em dia, então vamos que vamos. ☕ 💪 🔥'
+  },
+  {
+    id: 'monday-s',
+    text: 'Bom dia, maratonistas e maratonistos da semana, o primeiro quilômetro é o mais difícil, mas já estamos na largada. 🏃 🏁 ⏱️'
+  },
+  {
+    id: 'monday-t',
+    text: 'Segunda-feira, colegas e colegos, é o dia de combinar metas, afiar a pontaria e acertar o alvo logo no primeiro tiro. 🎯 🏹 🤝'
+  },
+  {
+    id: 'monday-u',
+    text: 'Bom dia, otimistas e otimistos de carteirinha, a semana promete e a gente cumpre, é só começar com o pé direito. 🦶 😄 🌟'
+  },
+  {
+    id: 'monday-v',
+    text: 'Queridas e queridos, segunda-feira pede disposição, foco e muito carinho com quem está ao lado. 💛 🎯 🫶'
+  },
+  {
+    id: 'monday-w',
+    text: 'Bom dia e boa semana, construtoras e construtores de dias felizes, vamos erguer sete dias sólidos a partir de hoje. 🧱 7️⃣ 🏗️'
+  },
+  {
+    id: 'monday-x',
+    text: 'Heroínas e heróis da primeira hora, hoje o despertador perdeu a briga e a vontade de vencer ganhou o round. ⏰ 🥊 🏆'
   }
 ]
 

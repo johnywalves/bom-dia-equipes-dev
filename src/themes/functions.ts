@@ -1,10 +1,13 @@
-import { FuncTheme, MessageType } from './types'
+import { MessageType } from './types'
 
-export const getTheme = (list: Array<FuncTheme>): FuncTheme => {
-  return list[Math.trunc(Math.random() * list.length)]
-}
+export const getRandom = (
+  list: Array<MessageType>,
+  excludedIds: ReadonlyArray<string> = [],
+  random: () => number = Math.random
+): MessageType => {
+  const excluded = new Set(excludedIds)
+  const available = list.filter(({ id }) => !excluded.has(id))
+  const source = available.length > 0 ? available : list
 
-export const getRandom = (list: Array<MessageType>): MessageType => {
-  const randomItem = list[Math.trunc(Math.random() * list.length)]
-  return randomItem
+  return source[Math.trunc(random() * source.length)]
 }

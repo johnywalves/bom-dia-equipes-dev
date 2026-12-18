@@ -60,6 +60,46 @@ const themeHappy: FuncTheme = () => [
   {
     id: 'happy-o',
     text: 'Bom dia, campeãs e campeões, que a disposição seja grande, as ideias sejam brilhantes e o resultado do dia deixe todo mundo feliz. 🏅 💡 🥰'
+  },
+  {
+    id: 'happy-p',
+    text: 'Bom dia, sorridentes e sorridentas, o sorriso é o único acessório que combina com qualquer roupa e deixa o dia mais leve. 😁 👕 ☀️'
+  },
+  {
+    id: 'happy-q',
+    text: 'Amigas e amigos incríveis, hoje o convite é simples: acordar com gratidão, trabalhar com carinho e distribuir gentileza como quem distribui confete. 🎊 🤗 💛'
+  },
+  {
+    id: 'happy-r',
+    text: 'Bom dia, gentis e gentos de coração, uma palavra amiga pode mudar o rumo de um dia inteiro, então distribuam sem moderação. 💬 🤝 🌈'
+  },
+  {
+    id: 'happy-s',
+    text: 'Colegas e colegos de time, que o café esteja no ponto, a internet esteja veloz e o bom humor chegue antes do primeiro e-mail. ☕ 📶 😄'
+  },
+  {
+    id: 'happy-t',
+    text: 'Bom dia, vizinhas e vizinhos de mesa, compartilhem o sorriso, dividam o lanche e multipliquem a alegria. 🪑 🍪 😊'
+  },
+  {
+    id: 'happy-u',
+    text: 'Radiantes e radiantas, hoje o sol nasceu só para ver vocês brilharem, então não deixem a plateia esperando. 🌞 ✨ 👏'
+  },
+  {
+    id: 'happy-v',
+    text: 'Bom dia, afortunadas e afortunados, quem acorda com saúde, amigos e um dia novo já começou ganhando o jogo. 🍀 💪 🎲'
+  },
+  {
+    id: 'happy-w',
+    text: 'Alegres e alegras da turma, que cada tarefa de hoje venha com um motivo para comemorar e um abraço no final. 🎉 ✅ 🫂'
+  },
+  {
+    id: 'happy-x',
+    text: 'Bom dia, damas e cavalheiros de ouro e de prata, hoje o time vale mais do que qualquer medalha, então vamos juntos para o pódio. 🥇 🥈 🏅'
+  },
+  {
+    id: 'happy-y',
+    text: 'Amigas e amigos do coração, o dia está bonito, o ânimo está alto e a energia positiva já está servida no balcão. 💖 🌤️ ⚡'
   }
 ]
 

@@ -56,6 +56,46 @@ const themeFriday: FuncTheme = () => [
   {
     id: 'friday-n',
     text: 'Boa sexta-feira, pessoal! Que o dia passe leve, o café esteja quentinho e a vontade de descansar seja merecida por tudo que construímos. ☕ 🛋️ 🌴'
+  },
+  {
+    id: 'friday-o',
+    text: 'Bom dia, sexteiras e sexteiros, o fim de semana está logo ali, só falta vencer esse último round com um sorriso. 🥊 😄 🎉'
+  },
+  {
+    id: 'friday-p',
+    text: 'Sextou, sexteiras e sexteiros! Hoje é dia de fechar pendências, celebrar conquistas e ligar o modo festa assim que o relógio bater o fim. 🗓️ 🥳 ⏰'
+  },
+  {
+    id: 'friday-q',
+    text: 'Bom dia, fãs de domingo e de sábado, antes dele chegar vamos entregar a sexta com muito capricho e boas risadas. 📆 🏆 😆'
+  },
+  {
+    id: 'friday-r',
+    text: 'Corredoras e corredores da última milha, a linha de chegada está à vista, apertem o passo e comemorem juntos quando cruzarmos a faixa. 🏃 🏁 🎊'
+  },
+  {
+    id: 'friday-s',
+    text: 'Bom dia, chefes e chefas do churrasco, acendam o fogo da motivação e preparem a mesa para uma sexta de muita fartura. 🔥 🥩 🍻'
+  },
+  {
+    id: 'friday-t',
+    text: 'Sexteiras e sexteiros de coração, o ponto de entrega está logo ali, vamos fechar a semana com chave de ouro e muita gratidão. 🔑 🏅 🙏'
+  },
+  {
+    id: 'friday-u',
+    text: 'Bom dia, dançarinas e dançarinos da sexta, coloquem a playlist para tocar, sacudam as preocupações e mexam o esqueleto. 🕺 💃 🎶'
+  },
+  {
+    id: 'friday-v',
+    text: 'Colegas e colegos de batalha, aguentamos firmes a semana inteira, hoje é dia de brindar à nossa resistência com um bom café. 🏰 ☕ 🥂'
+  },
+  {
+    id: 'friday-w',
+    text: 'Bom dia, preguiçosas e preguiçosos do sofá, o descanso está programado, mas primeiro vamos fechar o expediente com muito brilho. 🛋️ 🦥 ⭐'
+  },
+  {
+    id: 'friday-x',
+    text: 'Sexta-feira, merecedoras e merecedores de descanso, deixem a mochila preparada, o coração leve e o sorriso pronto para o fim de semana. 🎒 💛 😄'
   }
 ]
 

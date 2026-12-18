@@ -52,6 +52,46 @@ const themeHoly: FuncTheme = () => [
   {
     id: 'holy-m',
     text: 'Bom dia, almas em busca de paz, respirem fundo, agradeçam pelo agora e deixem a calma conduzir cada passo desta manhã. 🧘 🌿 ☮️'
+  },
+  {
+    id: 'holy-n',
+    text: 'Bom dia, serenas e serenos, que a paz da manhã cubra nossos pensamentos e a esperança abra as portas deste novo dia. 🕊️ 🌅 🙏'
+  },
+  {
+    id: 'holy-o',
+    text: 'Filhas e filhos da esperança, agradeçam pelo ontem, confiem no hoje e caminhem sem medo rumo ao amanhã. 🙏 🌄 🛤️'
+  },
+  {
+    id: 'holy-p',
+    text: 'Bom dia, gratas e gratos de coração, a gratidão é a oração mais curta e a mais poderosa de todas. 🤲 💛 ✨'
+  },
+  {
+    id: 'holy-q',
+    text: 'Fiéis e fieizas da boa esperança, que a fé seja lanterna nos dias nublados e que o amor seja sempre o destino. 🕯️ ☁️ ❤️'
+  },
+  {
+    id: 'holy-r',
+    text: 'Bom dia, iluminadas e iluminados, que a luz que habita em vocês toque cada pessoa que cruzar o seu caminho hoje. 💡 😇 🌟'
+  },
+  {
+    id: 'holy-s',
+    text: 'Pacientes e pacientas do tempo certo, tudo tem a sua hora e cada passo dado com fé chega onde deve chegar. ⏳ 🌱 🙏'
+  },
+  {
+    id: 'holy-t',
+    text: 'Bom dia, abençoadas e abençoados com mais um amanhecer, que a bondade seja a nossa moeda e a paz o nosso troféu. 🌅 🪙 🏆'
+  },
+  {
+    id: 'holy-u',
+    text: 'Peregrinas e peregrinos do cotidiano, cada dia é uma pequena romaria, então levem na mochila fé, bondade e boas risadas. 🎒 ⛪ 😄'
+  },
+  {
+    id: 'holy-v',
+    text: 'Bom dia, amorosas e amorosos de alma leve, que o perdão seja a primeira atitude da manhã e o abraço a última do dia. 💞 🕊️ 🫂'
+  },
+  {
+    id: 'holy-w',
+    text: 'Guardiãs e guardiões da paz interior, respirem fundo, silenciem o barulho e escutem a voz serena que diz que tudo vai dar certo. 🧘 🔔 🌿'
   }
 ]
 
